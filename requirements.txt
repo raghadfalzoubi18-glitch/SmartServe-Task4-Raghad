@@ -1,0 +1,11 @@
+streamlit
+google-genai
+python-dotenv
+pypdf
+chromadb
+sentence-transformers
+python-docx
+fastapi
+uvicorn
+httpx
+pytest
